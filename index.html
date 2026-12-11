@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pràctica Cloudflare Pages</title>
+</head>
+<body>
+    <h1>Aplicació desplegada en Cloudflare Pages</h1>
+    <p>Pràctica de Digitalització</p>
+
+    <p>Comptador: <span id="comptador">0</span></p>
+    <button onclick="incrementar()">Incrementar</button>
+
+    <script>
+        let comptador = 0;
+
+        function incrementar() {
+            comptador++;
+            document.getElementById("comptador").textContent = comptador;
+        }
+    </script>
+</body>
+</html>
